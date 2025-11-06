@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api/students"
+  baseURL: "https://student-86ck.onrender.com/api/students"
 });
 
 export default API;
